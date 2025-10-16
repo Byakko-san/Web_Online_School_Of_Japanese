@@ -1,0 +1,488 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Raleway:ital,wght@0,223;1,223&display=swap');
+@font-face {
+    font-family: 'UDDigiKyokasho';
+    src: url('fonts/UDDigiKyokashoN-B-01.ttf') format('truetype');
+}
+
+
+* {
+    padding: 0;
+    margin: 0;
+}
+ul {
+    all: unset;
+}
+p {
+    all: unset;
+}
+li {
+    all: unset;
+}
+h5{
+    all: unset;
+}
+label{
+    all: unset;
+}
+/*--------------------------------------------*/
+#backgr {
+    background: url("media/most.jpg") no-repeat;
+    background-color: rgba(0, 43, 63, 50%);
+    background-blend-mode: overlay;
+    background-size: cover;
+    background-attachment: fixed;
+}
+/*--------------------------------------------*/
+.nav-brand {
+    width: 5.6vw;
+    height: 5.6vw;
+}
+#navPanel li {
+    list-style: none;
+    display: inline-flex;
+}
+#navPanel li:not(:last-of-type) { /*Отступы от кнопок (кроме последней)*/
+    margin-right: 3vw;
+}
+#navPanel a {
+    color: #002B3F;
+    font-family: Nunito;
+    font-weight: bolder;
+    font-size: 2vw;
+    text-decoration: none;
+    transition: .3s linear;
+}
+#navPanel ul {
+    display: flex;
+}
+#navPanel {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgba(245, 245, 245, 70%);
+    padding-left: 2vw;
+    padding-right: 2vw;
+    padding-top: 1.2vh;
+    padding-bottom: 1.2vh;
+    margin-top: 3vh;
+    margin-left: 12vw;
+    margin-right: 12vw;
+    border-radius: 2.6vw;
+}
+#navPanel li a:hover {
+    color: #F53E4A;
+}
+/*--------------------------------------------*/
+#header {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+#japBlock {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    background-color: rgba(0, 43, 63, 70%);
+    margin-top: 16vh;
+    margin-left: 20vw;
+    margin-right: 20vw;
+    padding: 5vw;
+    border-radius: 3vw;
+}
+#japBlock p {
+    color: #F53E4A;
+    text-align: center;
+    font-family: UDDigiKyokasho;
+    font-weight: bolder;
+    font-size: 4vw;
+}
+/*--------------------------------------------*/
+.block-1 {
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    height: 110vh;
+    background-color: #ffffff;
+}
+.block-2 {
+    width: 100%;
+    display: flex;
+    height: 110vh;
+    background-color: #0d3c52;
+    align-items: center;
+    justify-content: center;
+}
+/*--------------------------------------------*/
+.form-container {
+    background: #ffffff;
+    padding: 4vh 2vw;
+    border-radius: 3vw;
+    box-shadow: 0 1vw 2vw rgba(0, 0, 0, 0.2);
+    display: flex;
+    margin-top: 10vh;
+    margin-bottom: 10vh;
+    width: 60%;
+}
+.form-container label {
+    font-weight: bolder;
+    color: #002B3F;
+    font-family: Raleway;
+    font-size: 1.5vw;
+    display: block;
+    margin-top: 2vh;
+    margin-bottom: 1vh;
+}
+.form-container input, select, textarea {
+    width: 100%;
+    padding: 0.8vw;
+    margin-bottom: 1vh;
+    border: 0.1vw solid #ddd;
+    border-radius: 1vw;
+    font-size: 1vw;
+}
+.form-container textarea {
+    resize: none;
+}
+.form-container input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #F53E4A;
+}
+.form-container button {
+    font-family: Nunito;
+    font-weight: bolder;
+    width: 100%;
+    padding: 1vw;
+    background: #F53E4A;
+    color: #fff;
+    font-size: 1.5vw;
+    border: none;
+    border-radius: 1vw;
+    cursor: pointer;
+    transition: 0.3s linear;
+    margin-top: 1.5vh;
+}
+.form-container button:hover {
+    box-shadow: 0 0 0.5vw 0.3vw #F53E4A;
+}
+#contact_info {
+    display: flex;
+    flex-direction: column;
+    margin-left: 5vw;
+    align-items: center;
+    width: 50%;
+}
+#contact_info label {
+    font-weight: bolder;
+    color: #002B3F;
+    font-family: Raleway;
+    font-size: 1.5vw;
+    display: block;
+    margin-top: 2vh;
+    margin-bottom: 1vh;
+}
+/* Стили для всплывающего сообщения */
+.toast {
+    position: fixed;
+    bottom: 2vh;
+    right: 2vw;
+    background-color: #4CAF50;
+    font-family: Raleway;
+    font-size: 1vw;
+    font-weight: bolder;
+    color: white;
+    padding: 1vh 1vw;
+    border-radius: 0.5vw;
+    box-shadow: 0 1vw 1vw rgba(0, 0, 0, 0.2);
+    opacity: 0;
+    transform: translateX(100%);
+    transition: opacity 0.5s, transform 0.5s;
+}
+.toast.show {
+    opacity: 1;
+    transform: translateX(0);
+}
+/*--------------------------------------------*/
+.slideshow {
+    width: 75%;
+    height: 70vh;
+    position: relative;
+    overflow: hidden;
+    background: #000;
+    border-radius: 5vw;
+}
+.slideshow-item {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    opacity: 0;
+    animation: slideanim 15s infinite;
+    pointer-events: none;
+}
+.slideshow-item:nth-child(1),
+.slideshow-item:nth-child(1) img {
+    animation-delay: 0;
+}
+.slideshow-item:nth-child(2),
+.slideshow-item:nth-child(2) img {
+    animation-delay: 5s;
+}
+.slideshow-item:nth-child(3),
+.slideshow-item:nth-child(3) img {
+    animation-delay: 10s;
+}
+.slideshow-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    animation: zoom 15s infinite;
+}
+.slideshow-item-text {
+    max-width: 60%;
+    position: absolute;
+    bottom: 5vh;
+    background-color: rgba(0,0,0,0.7);
+    color: #fff;
+    padding-top: 2.5vh;
+    padding-bottom: 2.5vh;
+    padding-left: 2vw;
+    padding-right: 1vw;
+    font-family: Raleway;
+}
+.slideshow-item-text h5 {
+    font-size: 2vw;
+    color: #F53E4A;
+    font-family: Raleway;
+    font-weight: bolder;
+}
+
+.slideshow-item-text p {
+    font-size: 1.3vw;
+}
+.slideshow-item-text a {
+    display: block;
+    color: #F53E4A;
+    font-family: Raleway;
+    font-weight: bolder;
+    font-size: 1vw;
+    text-decoration: underline;
+    text-underline-offset: 0.4vh;
+    transition: .3s linear;
+    margin-top: 1vh;
+}
+.slideshow-item-text a:hover {
+    color: #ffe9e9;
+}
+@keyframes slideanim {
+    16.67% {
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    33.33% {
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    66.67% {
+        opacity: 0;
+    }
+}
+@keyframes zoom {
+    50% {
+        transform: scale(1.2);
+    }
+}
+/*--------------------------------------------*/
+#faq {
+    display: flex;
+    flex-direction: column;
+    margin-top: 5vh;
+}
+    #faq .faq-font {
+        font-weight: bolder;
+        color: #ffffff;
+        font-family: Raleway;
+        font-size: 2vw;
+    }
+/*--------------------------------------------*/
+#teacher {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-left: 12vw;
+    margin-right: 12vw;
+}
+#teacher > p {
+    font-weight: bolder;
+    font-size: 4vw;
+    color: #002B3F;
+    font-family: Nunito;
+    font-weight: bolder;
+    margin-bottom: 10vh;
+}
+#teacher_descr > p {
+    width: 20vw;
+    text-align: center;
+    font-weight: bolder;
+    color: #002B3F;
+    font-family: Raleway;
+    font-size: 2vw;
+    margin-right: 7vw;
+}
+#teacher_descr{
+    display: flex;
+    flex-direction: row;
+}
+#teacher_photo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 5vh;
+}
+#teacher_photo > .tch-pht {
+    width: 20vw;
+    height: 20vw;
+    border-style: solid;
+    border-width: 0.3vw;
+    border-color: #F53E4A;
+    border-radius: 50%;
+    margin-right: 7vw;
+    background-size: cover;
+    transition: .3s linear;
+}
+.modal-content > .tch-pht {
+    margin-right: 0;
+    width: 15vw;
+    height: 15vw;
+    border-radius: 50%;
+    background-size: cover;
+}
+.modal-content p {
+    margin-top: 1vw;
+    width: 30vw;
+    text-align: center;
+    font-weight: bolder;
+    color: #002B3F;
+    font-family: Raleway;
+    font-size: 1.5vw;
+}
+#teacher_photo > .tch-pht:hover {
+    width: 25vw;
+    height: 25vw;
+    border-style: solid;
+    border-width: 0.3vw;
+    border-color: #F53E4A;
+    border-radius: 50%;
+    margin-right: 7vw;
+    background-size: cover;
+    cursor: pointer;
+    box-shadow: 0 0 5vw 0.3vw #9c9c9c;
+}
+
+.modal_tch {
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    opacity: 0;
+    visibility: hidden; 
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+.modal_tch.show {
+    opacity: 1;
+    visibility: visible; 
+}
+.modal_tch.show .modal-content {
+    transform: scale(1);
+}
+.modal-content {
+    padding-top: 3vh;
+    padding-bottom: 3vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    margin: 10% auto;
+    border-radius: 5vw;
+    width: 50%;
+    transform: scale(0.9);
+    transition: transform 0.3s ease;
+}
+/*--------------------------------------------*/
+.button_ {
+    display: flex;
+    justify-content: center;
+    margin-top: 3vh;
+    transition: .2s linear;
+}
+.button_ button {
+    padding-top: 0.6vw;
+    padding-bottom: 0.6vw;
+    padding-right: 4vw;
+    padding-left: 4vw;
+    border-style: solid;
+    border-radius: 5vw;
+    border-width: 0;
+    color: white;
+    transition: .2s linear;
+    background: #F53E4A;
+    font-family: Nunito;
+    font-weight: bolder;
+    font-size: 2vw;
+}
+.button_ button:hover {
+    box-shadow: 0 0 0.5vw 0.3vw #F53E4A;
+}
+.button_ button:active {
+    padding-top: 0.5vw;
+    padding-bottom: 0.5vw;
+    padding-right: 3.9vw;
+    padding-left: 3.9vw;
+    border-radius: 4.9vw;
+    color: white;
+    transition: .2s linear;
+    background: #F53E4A;
+    font-family: Nunito;
+    font-weight: bolder;
+    font-size: 1.9vw;
+}
+/*--------------------------------------------*/
+#footer {
+    background-color: #002B3F;
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content:center;
+
+}
+#age_num {
+    text-align: center;
+    padding: 3vw;
+    padding-top: 2vw;
+    padding-bottom: 2vw;
+    border-style: solid;
+    border-width: 0.2vw;
+    border-radius: 50%;
+    border-color: #F53E4A;
+    color: #F53E4A;
+    background-color: #002B3F;
+    font-size: 5vw;
+    font-family: Raleway;
+    margin-bottom: 5vh;
+}
+#footer label {
+    font-weight: bolder;
+    color: #ffffff;
+    font-family: Raleway;
+    font-size: 1vw;
+    display: block;
+    margin-bottom: 0.8vh;
+}
+/*--------------------------------------------*/

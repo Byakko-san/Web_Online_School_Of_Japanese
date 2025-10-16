@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ўкола €понского €зыка Byakko</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+          crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+          integrity="sha384-tViUnnbYAV00FLIhhi3v/dWt3Jxw4gZQcNoSCxCIFNJVCx7/D55/wXsrNIRANwdD"
+          crossorigin="anonymous">
+
+    <link rel="stylesheet" href="media.css" />
+</head>
+
+<body id="backgr">
+    <div id="navPanel" class="sticky-top">
+        <a class="nav-brand" href="index.html">
+            <img src="media/logo.png" alt="LOGO" />
+        </a>
+
+        <ul>
+            <li>
+                <a href="index.html#register">«јѕ»—ј“№—я</a>
+            </li>
+            <li>
+                <a href="review.html">ќ“«џ¬џ</a>
+            </li>
+            <li>
+                <a href="price.html">÷≈Ќџ</a>
+            </li>
+            <li>
+                <a href="index.html#faq">FAQ</a>
+            </li>
+            <li>
+                <a href="media.html">ћ≈ƒ»ј</a>
+            </li>
+        </ul>
+
+    </div>
+
+    <div class="block-1">
+        <div id="gallery">
+            <div onclick="showModal('modal_tch11','navPanel')" class="photo" style="background-image: url(media/photo/girls-1822521_1920.jpg);"></div>
+            <div onclick="showModal('modal_tch12','navPanel')" class="photo" style="background-image: url(media/photo/japan-4141578_1920.jpg)"></div>
+            <div onclick="showModal('modal_tch13','navPanel')" class="photo" style="margin-right: 0; background-image: url(media/photo/kimono-4744625_1920.jpg) "></div>
+        </div>
+        <div id="gallery">
+            <div onclick="showModal('modal_tch21','navPanel')" class="photo" style="background-image: url(media/photo/man-eating-salmon-dish-bowl-restaurant.jpg);"></div>
+            <div onclick="showModal('modal_tch22','navPanel')" class="photo" style="background-image: url(media/photo/daigo-ji-temple-autumn-kyoto-japan.jpg)"></div>
+            <div onclick="showModal('modal_tch23','navPanel')" class="photo" style="margin-right: 0; background-image: url(media/photo/full-shot-people-practicing-tai-chi-outside.jpg) "></div>
+        </div>
+        <div id="gallery">
+            <div onclick="showModal('modal_tch31','navPanel')" class="photo" style="background-image: url(media/photo/young-family-spending-time-with-their-toddler.jpg);"></div>
+            <div onclick="showModal('modal_tch32','navPanel')" class="photo" style="background-image: url(media/photo/golden-pavilion-kinkakuji-temple-kyoto-japan.jpg)"></div>
+        </div>
+
+        <div id="modal_tch11" class="modal_tch">
+            <div class="photo">
+                <span class="close" onclick="closeModal('modal_tch11', 'navPanel')"><i class="bi bi-arrow-bar-right"></i></span>
+                <img src="media/photo/girls-1822521_1920.jpg" alt="Alternate Text" />
+                <p>Ћетний вечер в гармонии с природой. ƒевушки в лЄгких летних кимоно наслаждаютс€ тЄплым закатным светом, подчеркива€ св€зь €понской культуры с красотой окружающего мира.</p>
+            </div>
+        </div>
+        <div id="modal_tch12" class="modal_tch">
+            <div class="photo">
+                <span class="close" onclick="closeModal('modal_tch12', 'navPanel')"><i class="bi bi-arrow-bar-right"></i></span>
+                <img src="media/photo/japan-4141578_1920.jpg" alt="Alternate Text" />
+                <p>„ас-пик на знаменитом перекрестке —ибу€. —отни людей пересекают один из самых оживленных перекрестков в мире - символ динамичного ритма жизни “окио.</p>
+            </div>
+        </div>
+        <div id="modal_tch13" class="modal_tch">
+            <div class="photo">
+                <span class="close" onclick="closeModal('modal_tch13', 'navPanel')"><i class="bi bi-arrow-bar-right"></i></span>
+                <img src="media/photo/kimono-4744625_1920.jpg" alt="Alternate Text" />
+                <p style="color: white;">ѕосещение храма в традиционном кимоно. ∆енщины в праздничных кимоно участвуют в традиционной церемонии у €понского храма, подчеркива€ уважение к культурным обыча€м.</p>
+            </div>
+        </div>
+        <div id="modal_tch21" class="modal_tch">
+            <div class="photo">
+                <span class="close" onclick="closeModal('modal_tch21', 'navPanel')"><i class="bi bi-arrow-bar-right"></i></span>
+                <img style="width: 35vw;" src="media/photo/man-eating-salmon-dish-bowl-restaurant.jpg" alt="Alternate Text" />
+                <p>¬кусный обед. –€дом сто€т традиционные €понские тарелки, красна€ чашка и бокал с водой, создава€ атмосферу уюта и наслаждени€ €понской кухней.</p>
+            </div>
+        </div>
+        <div id="modal_tch22" class="modal_tch">
+            <div class="photo">
+                <span class="close" onclick="closeModal('modal_tch22', 'navPanel')"><i class="bi bi-arrow-bar-right"></i></span>
+                <img src="media/photo/daigo-ji-temple-autumn-kyoto-japan.jpg" alt="Alternate Text" />
+                <p>“радиционный €понский храм в окружении осенней природы. ƒерев€нный мостик ведЄт к храму, отража€сь в спокойных водах пруда, создава€ атмосферу гармонии и умиротворени€.</p>
+            </div>
+        </div>
+        <div id="modal_tch23" class="modal_tch">
+            <div class="photo">
+                <span class="close" onclick="closeModal('modal_tch23', 'navPanel')"><i class="bi bi-arrow-bar-right"></i></span>
+                <img src="media/photo/full-shot-people-practicing-tai-chi-outside.jpg" alt="Alternate Text" />
+                <p>ѕрактика тай-чи. “ай-чи - это традиционна€ китайска€ практика, котора€ состоит из плавных движений Ч форм, перетекающих из одной в другую наподобие медленного танца.</p>
+            </div>
+        </div>
+        <div id="modal_tch31" class="modal_tch">
+            <div class="photo">
+                <span class="close" onclick="closeModal('modal_tch31', 'navPanel')"><i class="bi bi-arrow-bar-right"></i></span>
+                <img src="media/photo/young-family-spending-time-with-their-toddler.jpg" alt="Alternate Text" />
+                <p>японска€ семь€.</p>
+            </div>
+        </div>
+        <div id="modal_tch32" class="modal_tch">
+            <div class="photo">
+                <span class="close" onclick="closeModal('modal_tch32', 'navPanel')"><i class="bi bi-arrow-bar-right"></i></span>
+                <img src="media/photo/golden-pavilion-kinkakuji-temple-kyoto-japan.jpg" alt="Alternate Text" />
+                <p>«олотой павильон  инкакудзи.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <div id="footer">
+        <div id="age_num">
+            6+
+        </div>
+        <label>
+            © 2024 Ўкола €понского €зыка "Byakko"
+        </label>
+        <label>
+             опирование материалов сайта строго запрещено. ¬се права защищены.
+        </label>
+
+    </div>
+
+    <script src="js script/photo_resize.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"
+            integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy"
+            crossorigin="anonymous"></script>
+
+</body>
+</html>

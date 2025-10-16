@@ -1,0 +1,223 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Raleway:ital,wght@0,223;1,223&display=swap');
+
+@font-face {
+    font-family: 'UDDigiKyokasho';
+    src: url('fonts/UDDigiKyokashoN-B-01.ttf') format('truetype');
+}
+
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+ul {
+    all: unset;
+}
+
+p {
+    all: unset;
+}
+
+li {
+    all: unset;
+}
+
+h5 {
+    all: unset;
+}
+
+label {
+    all: unset;
+}
+/*--------------------------------------------*/
+#backgr {
+    background: url("media/most.jpg") no-repeat;
+    background-color: rgba(0, 43, 63, 50%);
+    background-blend-mode: overlay;
+    background-size: cover;
+    background-attachment: fixed;
+}
+/*--------------------------------------------*/
+.nav-brand {
+    width: 5.6vw;
+    height: 5.6vw;
+}
+
+#navPanel li {
+    list-style: none;
+    display: inline-flex;
+}
+
+    #navPanel li:not(:last-of-type) { /*Отступы от кнопок (кроме последней)*/
+        margin-right: 3vw;
+    }
+
+#navPanel a {
+    color: #002B3F;
+    font-family: Nunito;
+    font-weight: bolder;
+    font-size: 2vw;
+    text-decoration: none;
+    transition: .3s linear;
+}
+
+#navPanel ul {
+    display: flex;
+}
+
+#navPanel {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgba(245, 245, 245, 70%);
+    padding-left: 2vw;
+    padding-right: 2vw;
+    padding-top: 1.2vh;
+    padding-bottom: 1.2vh;
+    margin-top: 3vh;
+    margin-left: 12vw;
+    margin-right: 12vw;
+    border-radius: 2.6vw;
+}
+
+#navPanel li a:hover {
+    color: #F53E4A;
+}
+/*--------------------------------------------*/
+.block-1 {
+    margin-left: 12vw;
+    margin-right: 12vw;
+    margin-top: 10vh;
+    margin-bottom: 20vh;
+    padding-left: 5vw;
+    padding-right: 5vw;
+    padding-top: 10vh;
+    padding-bottom: 10vh;
+    justify-content: center;
+    flex-direction: column;
+    display: flex;
+    background-color: #ffffff;
+    border-radius: 5vw;
+}
+/*--------------------------------------------*/
+.table {
+    width: 100%;
+    background-color: #F53E4A;
+    border-collapse: collapse;
+    border-spacing: 0;
+    border-radius: 2vw;
+    overflow: hidden;
+    border-width: 0.1vw;
+    border-style: solid;
+    margin-bottom: 7vh;
+}
+
+.table td, th {
+    padding: 4vw;
+}
+.table tr {
+    border-bottom: 0.1vw solid #F53E4A;
+}
+    .table thead th {
+        font-weight: bold;
+        text-align: left;
+        background: #F53E4A;
+        font-size: 1.7vw;
+        font-family: Nunito;
+        color: #ffffff;
+        vertical-align: middle;
+        text-align: center;
+    }
+.table tbody td {
+    padding: 2vw;
+    text-align: left;
+    font-size: 1.3vw;
+    vertical-align: middle;
+    text-align: center;
+    border-collapse: collapse;
+    border-right: 0.1vw solid #F53E4A;
+    font-family: Raleway;
+    font-weight: bold;
+    color: #002B3F;
+    background-color: #fffafa;
+}
+/*--------------------------------------------*/
+.block-1 p {
+    font-family: Raleway;
+    font-size: 1.3vw;
+    font-weight: bold;
+    color: #002B3F;
+}
+/*--------------------------------------------*/
+.button_ {
+    display: flex;
+    justify-content: center;
+    margin-top: 5vh;
+    transition: .2s linear;
+}
+    .button_ button {
+        padding-top: 0.6vw;
+        padding-bottom: 0.6vw;
+        padding-right: 8vw;
+        padding-left: 8vw;
+        border-style: solid;
+        border-radius: 5vw;
+        border-width: 0;
+        color: white;
+        transition: .2s linear;
+        background: #F53E4A;
+        font-family: Nunito;
+        font-weight: bolder;
+        font-size: 2vw;
+    }
+.button_ button:hover {
+    box-shadow: 0 0 0.5vw 0.3vw #F53E4A;
+}
+        .button_ button:active {
+            padding-top: 0.5vw;
+            padding-bottom: 0.5vw;
+            padding-right: 3.9vw;
+            padding-left: 3.9vw;
+            border-radius: 4.9vw;
+            color: white;
+            transition: .2s linear;
+            background: #F53E4A;
+            font-family: Nunito;
+            font-weight: bolder;
+            font-size: 1.9vw;
+        }
+/*--------------------------------------------*/
+#footer {
+    background-color: #002B3F;
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#age_num {
+    text-align: center;
+    padding: 3vw;
+    padding-top: 2vw;
+    padding-bottom: 2vw;
+    border-style: solid;
+    border-width: 0.2vw;
+    border-radius: 50%;
+    border-color: #F53E4A;
+    color: #F53E4A;
+    background-color: #002B3F;
+    font-size: 5vw;
+    font-family: Raleway;
+    margin-bottom: 5vh;
+}
+
+#footer label {
+    font-weight: bolder;
+    color: #ffffff;
+    font-family: Raleway;
+    font-size: 1vw;
+    display: block;
+    margin-bottom: 0.8vh;
+}

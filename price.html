@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Школа японского языка Byakko</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+          crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+          integrity="sha384-tViUnnbYAV00FLIhhi3v/dWt3Jxw4gZQcNoSCxCIFNJVCx7/D55/wXsrNIRANwdD"
+          crossorigin="anonymous">
+
+    <link rel="stylesheet" href="price.css" />
+</head>
+
+<body id="backgr">
+    <div id="navPanel" class="sticky-top">
+        <a class="nav-brand" href="index.html">
+            <img src="media/logo.png" width="90" height="90" alt="LOGO" />
+        </a>
+
+        <ul>
+            <li>
+                <a href="index.html#register">ЗАПИСАТЬСЯ</a>
+            </li>
+            <li>
+                <a href="review.html">ОТЗЫВЫ</a>
+            </li>
+            <li>
+                <a href="price.html">ЦЕНЫ</a>
+            </li>
+            <li>
+                <a href="index.html#faq">FAQ</a>
+            </li>
+            <li>
+                <a href="media.html">МЕДИА</a>
+            </li>
+        </ul>
+
+    </div>
+
+    <div class="block-1">
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>Форма</th>
+                    <th>Программа</th>
+                    <th>Частота занятий в неделю</th>
+                    <th>Цена за час</th>
+                    <th>Цена в месяц</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td rowspan="3">Очно</td>
+                    <td>Уровни N5-N2</td>
+                    <td>2 раза</td>
+                    <td>500 руб</td>
+                    <td>4000</td>
+                </tr>
+                <tr>
+                    <td>Подготовка к JLPT</td>
+                    <td>3 раза</td>
+                    <td>700 руб</td>
+                    <td>8400</td>
+                </tr>
+                <tr>
+                    <td>Разговорный</td>
+                    <td>2 раза</td>
+                    <td>600 руб</td>
+                    <td>4800</td>
+                </tr>
+                <tr>
+                    <td rowspan="3">Онлайн</td>
+                    <td>Уровни N5-N2</td>
+                    <td rowspan="3">По договоренности*</td>
+                    <td>800 руб</td>
+                    <td rowspan="3">---</td>
+                </tr>
+                <tr>
+                    <td>Подготовка к JLPT</td>
+                    <td>700 руб</td>
+                </tr>
+                <tr>
+                    <td>Разговорный</td>
+                    <td>850 руб</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p>При выборе онлайн-занятий Вы сами выбираете частоту занятий, <label style="color: #F53E4A;">НО НЕ БОЛЕЕ 4-Х УРОКОВ В НЕДЕЛЮ.</label></p>
+        <p style="text-align: center; margin-top: 2vh;"><label style="color: #F53E4A;">По всем вопросам обращаться: </label> <br />Телефон: 8-999-777-66-55 <br />Почта: bkko@mail.ru</p>
+
+        <div class="button_">
+            <button type="button" id="trial_lesson" onclick="navigate()">
+                ЗАПИСАТЬСЯ
+            </button>
+        </div>
+    </div>
+
+    <div id="footer">
+        <div id="age_num">
+            6+
+        </div>
+        <label>
+            © 2024 Школа японского языка "Byakko"
+        </label>
+        <label>
+            Копирование материалов сайта строго запрещено. Все права защищены.
+        </label>
+
+    </div>
+
+    <script src="js script/try_lesson.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"
+            integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy"
+            crossorigin="anonymous"></script>
+
+</body>
+</html>

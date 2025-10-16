@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Школа японского языка Byakko</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+          crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+          integrity="sha384-tViUnnbYAV00FLIhhi3v/dWt3Jxw4gZQcNoSCxCIFNJVCx7/D55/wXsrNIRANwdD"
+          crossorigin="anonymous">
+
+    <link rel="stylesheet" href="main.css" />
+</head>
+
+<body id="backgr">
+    <div id="navPanel" class="sticky-top">
+        <a class="nav-brand" href="#">
+            <img src="media/logo.png" width="90" height="90" alt="LOGO" />
+        </a>
+
+        <ul>
+            <li>
+                <a href="#register">ЗАПИСАТЬСЯ</a>
+            </li>
+            <li>
+                <a href="review.html">ОТЗЫВЫ</a>
+            </li>
+            <li>
+                <a href="price.html">ЦЕНЫ</a>
+            </li>
+            <li>
+                <a href="#faq">FAQ</a>
+            </li>
+            <li>
+                <a href="media.html">МЕДИА</a>
+            </li>
+        </ul>
+
+    </div>
+
+    <div id="header">
+        <div id="japBlock">
+            <p style="letter-spacing: -0.8vw;">みんなの日本語!</p>
+            <p style="color: #ffffff; font-family: Raleway; font-size: 2vw; ">Откройте для себя двери в мир японского языка и изучите первую небезызвестную фразу!</p>
+            <div class="button_">
+                <button type="button" id="trial_lesson" onclick="navigate()">
+                    ПРОБНЫЙ УРОК
+                </button>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="block-1">
+        <div id="teacher">
+            <p>
+                ПРЕПОДАВАТЕЛИ
+            </p>
+
+            <div id="teacher_photo">
+                <div onclick="showModal('modal_tch1')" class="tch-pht" style="background-image: url(media/photo/portrait-braless-woman-outdoors-with-smartphone1.jpg);"></div>
+                <div onclick="showModal('modal_tch2')" class="tch-pht" style="background-image: url(media/photo/asian.jpg)"></div>
+                <div onclick="showModal('modal_tch3')" class="tch-pht" style="margin-right: 0; background-image: url(media/photo/portrait-pretty-happy-woman-park.jpg) "></div>
+            </div>
+
+            <div id="teacher_descr">
+                <p>
+                    София Романова
+                </p>
+                <p>
+                    Акио Ямадзаки
+                </p>
+                <p style="margin-right: 0;">
+                    Мира Ковальская
+                </p>
+            </div>
+
+            <div id="modal_tch1" class="modal_tch">
+                <div class="modal-content">
+                    <div class="tch-pht" style="background-image: url(media/photo/portrait-braless-woman-outdoors-with-smartphone1.jpg);"></div>
+                    <p style="color: #F53E4A; margin-top: 1.5vh; font-size: 2vw;">София Романова</p>
+                    <p style="text-align: justify;">Опытный преподаватель японского языка с 8-летним стажем. Специализируется на обучении с нуля и подготовке к JLPT. Использует современные методики для быстрого освоения японской грамматики и разговорной речи.</p>
+                </div>
+            </div>
+
+            <div id="modal_tch2" class="modal_tch">
+                <div class="modal-content">
+                    <div class="tch-pht" style="background-image: url(media/photo/asian.jpg);"></div>
+                    <p style="color: #F53E4A; margin-top: 1.5vh; font-size: 2vw;">Акио Ямадзаки</p>
+                    <p style="text-align: justify;">Носитель языка с опытом преподавания более 5 лет. Помогает студентам освоить живую речь и японскую культуру. Его уроки — это сочетание языка и традиций Японии.</p>
+                </div>
+            </div>
+
+            <div id="modal_tch3" class="modal_tch">
+                <div class="modal-content">
+                    <div class="tch-pht" style="background-image: url(media/photo/portrait-pretty-happy-woman-park.jpg);"></div>
+                    <p style="color: #F53E4A; margin-top: 1.5vh; font-size: 2vw;">Мира Ковальская</p>
+                    <p style="text-align: justify;">Преподаватель с международной сертификацией и многолетним опытом. Специализируется на интерактивных уроках, которые помогают освоить язык через практику и диалоги.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="block-2" style="flex-direction: column;">
+        <p style="font-weight: bolder; font-size: 4vw; color: #ffffff; font-family: Nunito; font-weight: bolder; margin-bottom: 5vh;">
+            НАША ЖИЗНЬ
+        </p>
+        <div class="slideshow">
+            <div class="slideshow-item">
+                <img src="media/photo/kimono-4744625_1920.jpg" alt="picture">
+                <div class="slideshow-item-text">
+                    <h5>Посещение храма в традиционном кимоно</h5><br />
+                    <p>Женщины в праздничных кимоно участвуют в традиционной церемонии у японского храма, подчеркивая уважение к культурным обычаям.</p>
+                    <br />
+                    <a href="media.html">Посмотреть все фото</a>
+                </div>
+            </div>
+            <div class="slideshow-item">
+                <img src="media/photo/japan-4141578_1920.jpg" alt="picture">
+                <div class="slideshow-item-text">
+                    <h5>Час пик на знаменитом перекрестке Сибуя</h5><br />
+                    <p>Сотни людей пересекают один из самых оживленных перекрестков в мире - символ динамичного ритма жизни Токио.</p>
+                    <br />
+                    <a href="media.html">Посмотреть все фото</a>
+                </div>
+            </div>
+            <div class="slideshow-item">
+                <img src="media/photo/girls-1822521_1920.jpg" alt="picture">
+                <div class="slideshow-item-text">
+                    <h5>Летний вечер в гармонии с природой</h5><br />
+                    <p>Девушки в лёгких летних кимоно наслаждаются тёплым закатным светом, подчеркивая связь японской культуры с красотой окружающего мира.</p>
+                    <br />
+                    <a href="media.html">Посмотреть все фото</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <a name="register"></a>
+    <div class="block-1" style="height: 140vh;">
+        <div class="form-container">
+            <div style="width: 50%;">
+                <label style="font-family: Nunito; color: #F53E4A; font-size: 2.5vw; margin-top: 0; margin-bottom: 0; text-align: center;">Запись на курсы</label>
+                <form id="applicationForm">
+                    <label for="name">Имя *</label>
+                    <input type="text" id="name" name="name" placeholder="Введите Ваше имя" required>
+
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" placeholder="Введите Ваш email" required>
+
+                    <label for="age">Ваш возраст *</label>
+                    <input type="number" id="age" name="age" placeholder="Введите Ваш возраст" required>
+
+                    <label for="phone">Телефон</label>
+                    <input type="tel" id="phone" name="phone" placeholder="Введите Ваш телефон">
+
+                    <label style="margin-bottom: 0" for="course">Выберите программу</label>
+                    <label style=" margin-top: 0; font-size:0.8vw; color: #294c5d">*выбирая онлайн-занятия, уточните, какую программу Вы хотите взять</label>
+                    <select id="course" name="course" required>
+                        <option value="n5-n2">N5-N2</option>
+                        <option value="jlpt">ПОДГОТОВКА К JLPT</option>
+                        <option value="speaking">РАЗГОВОНЫЙ (N5-N1)</option>
+                        <option value="online">ОНЛАЙН-ЗАНЯТИЯ</option>
+                    </select>
+
+                    <label for="message">Ваше сообщение</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Комментарии"></textarea>
+
+                    <button type="submit">Отправить</button>
+                </form>
+            </div>
+            <div id="contact_info">
+                <label style="font-family: Nunito; color: #F53E4A; font-size: 2.5vw; margin-top: 0; margin-bottom: 0;">Наши контакты</label>
+                <label>Телефон: 8-999-777-66-55</label>
+                <label>Почта: bkko@mail.ru</label>
+            </div>
+        </div>
+    </div>
+    <div class="toast" id="toastMessage">Заявка успешно отправлена!</div>
+
+    <a name="faq"></a>
+    <div class="block-2" style="flex-direction:column; height: 130vh; align-items: normal; justify-content: normal; padding-left: 12vw; padding-right: 12vw;">
+        <p style="font-weight: bolder; text-align: center; font-size: 4vw; color: #ffffff; font-family: Nunito; font-weight: bolder; margin-top: 10vh; ">
+            FAQ
+        </p>
+        <div id="faq">
+            <p class="d-inline-flex gap-1">
+                <div class="faq-font" style="margin-bottom: 3vh;">
+                    <button style="padding: 0.7vw; padding-top: 0.5vw; padding-bottom: 0.5vw; margin-right: 0.5vw; background-color: #F53E4A; border-color: #F53E4A;" class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseExample1" aria-expanded="false" aria-controls="collapseExample">
+                        <i class="bi bi-caret-down-fill"></i>
+                    </button>
+                    Можно ли заниматься дистанционно?
+                    <hr />
+                    <div class="collapse" id="collapseExample1" style="margin-top: 1vh;">
+                        <div style="font-size: 1vw; font-weight: bold; font-family: Raleway; background-color: #0d3c52; border-color: #ffffff;" class="card card-body">
+                            Да, возможно проведение индивидуальных занятий онлайн через Zoom\Skype.
+                        </div>
+                    </div>
+                </div>
+            </p>
+
+            <p class="d-inline-flex gap-1">
+                <div class="faq-font" style="margin-bottom: 3vh;">
+                    <button style="padding: 0.7vw; padding-top: 0.5vw; padding-bottom: 0.5vw; margin-right: 0.5vw; background-color: #F53E4A; border-color: #F53E4A;" class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseExample2" aria-expanded="false" aria-controls="collapseExample">
+                        <i class="bi bi-caret-down-fill"></i>
+                    </button>
+                    Как записаться на пробное занятие?
+                    <hr />
+                    <div class="collapse" id="collapseExample2" style="margin-top: 1vh;">
+                        <div style="font-size: 1vw; font-weight: bold; font-family: Raleway; background-color: #0d3c52; border-color: #ffffff;" class="card card-body">
+                            Вы можете оставить заявку на пробный урок через форму на сайте, и мы свяжемся с вами для уточнения деталей.
+                        </div>
+                    </div>
+                </div>
+            </p>
+
+            <p class="d-inline-flex gap-1">
+                <div class="faq-font" style="margin-bottom: 3vh;">
+                    <button style="padding: 0.7vw; padding-top: 0.5vw; padding-bottom: 0.5vw; margin-right: 0.5vw; background-color: #F53E4A; border-color: #F53E4A;" class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseExample3" aria-expanded="false" aria-controls="collapseExample">
+                        <i class="bi bi-caret-down-fill"></i>
+                    </button>
+                    Какие уровни знания японского языка можно изучить в вашей школе?
+                    <hr />
+                    <div class="collapse" id="collapseExample3" style="margin-top: 1vh;">
+                        <div style="font-size: 1vw; font-weight: bold; font-family: Raleway; background-color: #0d3c52; border-color: #ffffff;" class="card card-body">
+                            У нас есть курсы для начинающих, продолжающих и продвинутых студентов. Мы готовим к JLPT от уровня N5 до N1.
+                        </div>
+                    </div>
+                </div>
+            </p>
+
+            <p class="d-inline-flex gap-1">
+                <div class="faq-font" style="margin-bottom: 3vh;">
+                    <button style="padding: 0.7vw; padding-top: 0.5vw; padding-bottom: 0.5vw; background-color: #F53E4A; margin-right: 0.5vw; border-color: #F53E4A;" class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseExample4" aria-expanded="false" aria-controls="collapseExample">
+                        <i class="bi bi-caret-down-fill"></i>
+                    </button>
+                    Какие материалы используются для обучения?
+                    <hr />
+                    <div class="collapse" id="collapseExample4" style="margin-top: 1vh;">
+                        <div style="font-size: 1vw; font-weight: bold; font-family: Raleway; background-color: #0d3c52; border-color: #ffffff;" class="card card-body">
+                            Мы используем современные учебники, такие как Genki, Minna no Nihongo и дополнительные материалы, разработанные нашими преподавателями.
+                        </div>
+                    </div>
+                </div>
+            </p>
+
+            <p class="d-inline-flex gap-1">
+                <div class="faq-font" style="margin-bottom: 3vh; ">
+                    <button style="padding: 0.7vw; padding-top: 0.5vw; padding-bottom: 0.5vw; margin-right: 0.5vw; background-color: #F53E4A; border-color: #F53E4A;" class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseExample5" aria-expanded="false" aria-controls="collapseExample">
+                        <i class="bi bi-caret-down-fill"></i>
+                    </button>
+                    Предоставляете ли вы сертификаты после окончания курса?
+                    <hr />
+                    <div class="collapse" id="collapseExample5" style="margin-top: 1vh;">
+                        <div style="font-size: 1vw; font-weight: bold; font-family: Raleway; background-color: #0d3c52; border-color: #ffffff;" class="card card-body">
+                            Нет, мы не выдаем сертификатов о прохождении обучения, но вы можете подтвердить свои знания, сдав официальный международный экзамен JLPT, где в случае успешного написания выдаются сертификаты о прохождении.
+                        </div>
+                    </div>
+                </div>
+            </p>
+        </div>
+    </div>
+
+    <div id="footer">
+        <div id="age_num">
+            6+
+        </div>
+        <label>
+            © 2024 Школа японского языка "Byakko"
+        </label>
+        <label>
+            Копирование материалов сайта строго запрещено. Все права защищены.
+        </label>
+
+    </div>
+
+    <script src="js script/application_confirm.js"></script>
+    <script src="js script/photo_interact.js"></script>
+    <script src="js script/try_lesson.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"
+            integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy"
+            crossorigin="anonymous"></script>
+</body>
+
+</html>
